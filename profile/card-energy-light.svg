@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="300" viewBox="0 0 800 300" role="img" aria-label="An AI controller in the switchboard: 12–22% less electricity, measured at 7 sites">
+<rect x="1" y="1" width="798" height="298" rx="22" fill="#ffffff" stroke="#dde3ea" stroke-width="2"/>
+<text x="40" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="17" fill="#d6331f" letter-spacing="1.5">CASE · INDUSTRIAL POWER</text>
+<text x="40" y="104" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="700" fill="#0d1b2a" letter-spacing="-0.5">An AI controller in the switchboard</text>
+<text x="40" y="186" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="66" font-weight="800" fill="#0d1b2a" letter-spacing="-2">12–22%</text>
+<text x="40" y="222" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" fill="#55657a">less electricity, measured at 7 sites</text>
+<path d="M40 246H760" stroke="#dde3ea" stroke-width="2"/>
+<text x="40" y="278" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" fill="#55657a">Reads the grid, picks the voltage, switches capacitors</text>
+<text x="760" y="278" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" font-weight="700" fill="#d6331f">Open →</text>
+</svg>
