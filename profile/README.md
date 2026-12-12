@@ -32,7 +32,7 @@
 
 ## Open data
 
-📦 **[wholesale-order-entry-test-set](https://github.com/opttoyschina/wholesale-order-entry-test-set)** — 100 messy wholesale orders (549 lines, 5 languages) with the answer key, four example catalogs and our agent's result for every line, under CC BY 4.0. Our run on 2 December 2026:
+📦 **[wholesale-order-entry-test-set](https://github.com/otccode-studio/wholesale-order-entry-test-set)** — 100 messy wholesale orders (549 lines, 5 languages) with the answer key, four example catalogs and our agent's result for every line, under CC BY 4.0. Our run on 2 December 2026:
 
 | Metric | Result |
 |---|---|
