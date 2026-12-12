@@ -43,6 +43,8 @@
 
 Run it on your own order-entry system, or on a vendor's, and compare.
 
+📚 **[case-studies](https://github.com/otccode-studio/case-studies)** — the four systems above as case files: the problem, what we built, and every result with its date and source.
+
 ## What we build, and from what price
 
 | Service | From | Live in |
@@ -78,7 +80,7 @@ Run it on your own order-entry system, or on a vendor's, and compare.
 
 ## Team
 
-| | |
+| Person | What they built |
 |---|---|
 | **Beket Mukhambetsagi** — Founder, principal systems & algorithm architect | Architect of the AI nesting platform; author of the OPTTOYSCHINA marketplace software (state copyright certificate No. 77136). In business since 2008, MBA, master's in analytics and forecasting from Maastricht School of Management. |
 | **Bakhtiyar Padash** — Lead marketplace & distributed systems architect | The marketplace engine behind opttoyschina.com: hybrid search, photo search on our own fine-tuned SigLIP2 model, edge caching, ERP integrations. |
@@ -88,7 +90,7 @@ For large projects the core team brings in up to ten vetted specialists from the
 
 ## OTC Code at a glance
 
-| | |
+| Fact | Detail |
 |---|---|
 | Company | OTC Code is the software studio of **OPTTOYSCHINA LLP**, a registered IT company in Kazakhstan |
 | Status | Resident of **Astana Hub**, Kazakhstan's national technology park (certificate No. 4079) |
