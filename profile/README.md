@@ -78,6 +78,17 @@ Run it on your own order-entry system, or on a vendor's, and compare.
 - [How stores stop overselling between the register and the website](https://otccode.com/insights/pos-inventory-sync-retail-stores/)
 - [Ten apps, no single view: why small businesses lose 25 hours a week](https://otccode.com/insights/disconnected-business-systems-ai-reporting/)
 
+## Published on Astana Hub
+
+Our engineering write-ups on the blog of Astana Hub, Kazakhstan's international technology park:
+
+- [How to test an AI order-entry agent before you buy it: 7 checks and our results on 100 orders](https://astanahub.com/en/v2/blog/we-gave-our-ai-order-entry-agent-100-messy-wholesale-orders-here-is-what-it-got-wrong/)
+- [Between the factory and the buyer: lessons from running a 384,103-product B2B marketplace](https://astanahub.com/en/v2/blog/7-lessons-from-running-our-own-b2b-marketplace-384103-products-426-enquiries-20-of-ads/)
+- [From CAD file to cutting table: how we built an AI cutting-room system for garment factories](https://astanahub.com/en/v2/blog/ot-cad-faila-do-raskroinogo-stola-kak-my-sozdali-sistemu-raskroia-s-ispolzovaniem-iskusstvennogo-in/)
+- [An AI in the switchboard: how we built a controller that cut a mill's electricity by 19%](https://astanahub.com/en/v2/blog/iskusstvennyi-intellekt-v-raspredelitelnom-shchite-kak-my-sozdali-kontroller-kotoryi-sokratil-potreb/)
+
+Company page on Astana Hub: [OTC Code / OPTTOYSCHINA LLP](https://astanahub.com/account/v2/company/34137/profile/activity/)
+
 ## Team
 
 | Person | What they built |
