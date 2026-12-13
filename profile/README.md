@@ -21,7 +21,7 @@
 </p>
 <p align="center">
 <a href="https://otccode.com/work/nesting/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/otccode-studio/.github/main/profile/card-nesting-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/otccode-studio/.github/main/profile/card-nesting-light.svg"><img src="https://raw.githubusercontent.com/otccode-studio/.github/main/profile/card-nesting-light.svg" alt="AI nesting platform: about 490,000 lines of code, 8,100+ automated tests" width="48%"></picture></a>
-<a href="https://otccode.com/work/energy/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/otccode-studio/.github/main/profile/card-energy-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/otccode-studio/.github/main/profile/card-energy-light.svg"><img src="https://raw.githubusercontent.com/otccode-studio/.github/main/profile/card-energy-light.svg" alt="AI power controller: 12–22% less electricity at 7 sites" width="48%"></picture></a>
+<a href="https://otccode.com/work/energy/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/otccode-studio/.github/main/profile/card-energy-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/otccode-studio/.github/main/profile/card-energy-light.svg"><img src="https://raw.githubusercontent.com/otccode-studio/.github/main/profile/card-energy-light.svg" alt="AI power controller: 11.9–22.1% less electricity at 7 sites" width="48%"></picture></a>
 </p>
 
 | System | What it does | Run it |
@@ -29,7 +29,7 @@
 | **AI sales & order-entry agent** | Reads a customer order from e-mail, Excel, PDF, a scan or a photo; matches every line to the catalog; prices it by the distributor's rules in code; sends exceptions to a manager in Slack or Teams; drafts the order in QuickBooks, NetSuite, Odoo, SAP Business One, Dynamics 365, Fishbowl, Cin7 or Zoho Inventory. Nothing is sent or posted without a person. | [Live demo](https://otccode.com/demo/ai-sales-agent/) · [Test report](https://otccode.com/insights/ai-order-entry-agent-100-orders-test/) |
 | **B2B marketplace engine** | Our own wholesale marketplace: 384,103 products from 5,233 factories, AI search by text (+31% recall on 1,285 test queries) and by camera in the browser (0.8 s, no app), 4 languages with Arabic right-to-left, 43 currencies, 1,568 pages. 426 wholesale enquiries from 67 countries on $20 of ads. | [opttoyschina.com](https://opttoyschina.com) · [Case](https://otccode.com/work/marketplace/) |
 | **AI nesting platform** | Reads pattern files from the factory's CAD (DXF in AAMA/ASTM, RUL, PRJ), lays the pieces out on fabric and issues 30 documents for the cutting room, plotter files at 1:1 included. ~490,000 lines of code, 8,100+ automated tests, built in 3.5 months. | [Case](https://otccode.com/work/nesting/) · [hasmik.ai](https://hasmik.ai) |
-| **AI power controller** | Reads the grid every second, picks the voltage and switches capacitor banks under load. 12–22% less electricity measured at seven sites, payback 1–2 years. | [Case](https://otccode.com/work/energy/) |
+| **AI power controller** | Reads the grid every second, picks the voltage and switches capacitor banks under load. 11.9–22.1% less electricity measured at seven sites, payback 1–2 years. | [Case](https://otccode.com/work/energy/) |
 
 ## Open data
 
