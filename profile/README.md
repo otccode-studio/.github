@@ -8,6 +8,7 @@
 <a href="https://otccode.com/insights/"><img src="https://img.shields.io/badge/Insights-0d1b2a?style=for-the-badge" alt="Insights"></a>
 <a href="mailto:hello@otccode.com"><img src="https://img.shields.io/badge/hello%40otccode.com-0d1b2a?style=for-the-badge&logo=maildotru&logoColor=white" alt="hello@otccode.com"></a>
 <a href="https://wa.me/77000479530"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
+<a href="https://www.facebook.com/otccode"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"></a>
 </p>
 
 **OTC Code** is a software studio that builds AI agents, B2B marketplaces and industrial software for small and mid-sized companies in the **USA, Canada, Europe and the Gulf**. We do not show slides. Every system below is running today, and you can operate it yourself before you talk to us.
@@ -53,7 +54,8 @@ Run it on your own order-entry system, or on a vendor's, and compare.
 | [Wholesale B2B marketplace](https://otccode.com/services/marketplace-development/) | $39,000 | 10–12 weeks |
 | Multi-vendor marketplace | $69,000 | 12–18 weeks |
 | Enterprise marketplace with ERP sync | $129,000 | 18–28 weeks |
-| [Store website connected to your register](https://otccode.com/services/retail-ecommerce/) (Square, Clover, Lightspeed, Shopify POS) | $6,000 | 3–4 weeks |
+| [Your existing store website connected to your register](https://otccode.com/services/retail-ecommerce/) (Square, Clover, Lightspeed, Shopify POS) | $6,000 | 3–4 weeks |
+| [New online store built around your register](https://otccode.com/services/retail-ecommerce/) | $15,000 | 6–8 weeks |
 | Up to five systems in one database, with reports and an AI assistant | $9,000 / $12,000 | 4–8 weeks |
 | [Export B2B websites for factories in China](https://otccode.com/zh/) (外贸独立站) | ¥35,800 | 6–8 weeks |
 
@@ -83,7 +85,7 @@ Run it on your own order-entry system, or on a vendor's, and compare.
 Our engineering write-ups on the blog of Astana Hub, Kazakhstan's international technology park:
 
 - [How to test an AI order-entry agent before you buy it: 7 checks and our results on 100 orders](https://astanahub.com/en/blog/we-gave-our-ai-order-entry-agent-100-messy-wholesale-orders-here-is-what-it-got-wrong)
-- [Between the factory and the buyer: lessons from running a 384,103-product B2B marketplace](https://astanahub.com/en/blog/7-lessons-from-running-our-own-b2b-marketplace-384103-products-426-enquiries-20-of-ads)
+- [Without the giants: how AI lets Chinese factories reach buyers in 67 countries directly](https://astanahub.com/en/blog/7-lessons-from-running-our-own-b2b-marketplace-384103-products-426-enquiries-20-of-ads)
 - [From CAD file to cutting table: how we built an AI cutting-room system for garment factories](https://astanahub.com/en/blog/ot-cad-faila-do-raskroinogo-stola-kak-my-sozdali-sistemu-raskroia-s-ispolzovaniem-iskusstvennogo-in)
 - [An AI in the switchboard: how we built a controller that cut a mill's electricity by 19%](https://astanahub.com/en/blog/iskusstvennyi-intellekt-v-raspredelitelnom-shchite-kak-my-sozdali-kontroller-kotoryi-sokratil-potreb)
 
@@ -108,6 +110,6 @@ For large projects the core team brings in up to ten vetted specialists from the
 | Clients | Small and mid-sized companies in the USA, Canada, the UK, Europe and the Gulf |
 | Focus | AI agents, B2B and multi-vendor marketplaces, retail integrations, industrial software |
 | Stack | Python, Rust, PostgreSQL + pgvector, Qdrant, Astro, nginx, Cloudflare |
-| Contact | [hello@otccode.com](mailto:hello@otccode.com) · WhatsApp +7 700 047 9530 · the founder answers himself, within one business day |
+| Contact | [hello@otccode.com](mailto:hello@otccode.com) · WhatsApp +7 700 047 9530 · [Facebook](https://www.facebook.com/otccode) · the founder answers himself, within one business day |
 
 <p align="center"><b>You have the idea. <a href="https://otccode.com">Send it in two lines →</a></b></p>
