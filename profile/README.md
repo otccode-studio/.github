@@ -38,7 +38,10 @@
 | Metric | Result |
 |---|---|
 | Made-up products or prices | **0** |
-| Lines matched correctly or handed to a person | **543 of 549 (98.9%)** |
+| Product matches accepted automatically and marked correct | **215 of 549** |
+| Lines correctly offered for human selection or clarification | **297 of 549** |
+| Out-of-catalog lines correctly excluded from the order | **31 of 549** |
+| Product-matching failures | **6 of 549** |
 | Typical order read and quoted | **4 seconds** |
 | AI cost for the whole run (100 orders + 300 follow-ups) | **$0.29** |
 
