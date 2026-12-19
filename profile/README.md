@@ -92,6 +92,8 @@ Our engineering write-ups on the blog of Astana Hub, Kazakhstan's international 
 - [From CAD file to cutting table: how we built an AI cutting-room system for garment factories](https://astanahub.com/en/blog/ot-cad-faila-do-raskroinogo-stola-kak-my-sozdali-sistemu-raskroia-s-ispolzovaniem-iskusstvennogo-in)
 - [An AI in the switchboard: how we built a controller that cut a mill's electricity by 19%](https://astanahub.com/en/blog/iskusstvennyi-intellekt-v-raspredelitelnom-shchite-kak-my-sozdali-kontroller-kotoryi-sokratil-potreb)
 - [How seven industrial sites cut electricity use by 11.9% to 22.1% with Energy-S](https://astanahub.com/en/blog/kak-sem-promyshlennykh-obektov-sokratili-potreblenie-elektroenergii-s-119-do-221-s-pomoshchiu-energ)
+- [771 metres of cutting or 498: which cutting plan would you choose?](https://astanahub.com/en/blog/771-metr-propila-ili-498-kakuiu-skhemu-propila-vy-by-vybrali)
+- [Why our garment nesting engine gets 93% of its gain in the first 4 seconds](https://astanahub.com/en/blog/pochemu-nash-dvizhok-raskladki-lekal-poluchaet-93-vyigrysha-za-pervye-4-sekundy)
 
 Company page on Astana Hub: [OTC Code / OPTTOYSCHINA LLP](https://astanahub.com/account/v2/company/34137/profile/activity/)
 
