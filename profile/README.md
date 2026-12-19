@@ -91,6 +91,7 @@ Our engineering write-ups on the blog of Astana Hub, Kazakhstan's international 
 - [Without the giants: how AI lets Chinese factories reach buyers in 67 countries directly](https://astanahub.com/en/blog/7-lessons-from-running-our-own-b2b-marketplace-384103-products-426-enquiries-20-of-ads)
 - [From CAD file to cutting table: how we built an AI cutting-room system for garment factories](https://astanahub.com/en/blog/ot-cad-faila-do-raskroinogo-stola-kak-my-sozdali-sistemu-raskroia-s-ispolzovaniem-iskusstvennogo-in)
 - [An AI in the switchboard: how we built a controller that cut a mill's electricity by 19%](https://astanahub.com/en/blog/iskusstvennyi-intellekt-v-raspredelitelnom-shchite-kak-my-sozdali-kontroller-kotoryi-sokratil-potreb)
+- [How seven industrial sites cut electricity use by 11.9% to 22.1% with Energy-S](https://astanahub.com/en/blog/kak-sem-promyshlennykh-obektov-sokratili-potreblenie-elektroenergii-s-119-do-221-s-pomoshchiu-energ)
 
 Company page on Astana Hub: [OTC Code / OPTTOYSCHINA LLP](https://astanahub.com/account/v2/company/34137/profile/activity/)
 
